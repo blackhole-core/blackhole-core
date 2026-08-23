@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="avatar.png" alt="profile" width="220">
+</p>
+
 # blackhole-core
 
 I like playing video games, learning how to code, and figuring out how to build actual robotic stuff.
